@@ -11,5 +11,47 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-# indexed on `email, unique: true`
-# indexed on `session_token, unique: true` 
+- indexed on `email, unique: true`
+- indexed on `session_token, unique: true` 
+
+# `notes`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `title`      | string    | not null                       |
+| `body`       | string    | not null                       |
+| `user_id`    | string    | not null, indexed, foreign key |
+| `note_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+- `user_id` references `user`
+- `note_id` references `notebook`
+- index on both `user_id` and `note_id`
+
+# `Notebooks`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `title`      | string    | not null                       |
+| `user_id`    | string    | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+- `user_id` references `user`
+- index on `user_id`
+
+# `tags`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `name`       | string    | not null                       |
+| `user_id`    | string    | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+- `user_id` references `user`
+- index on `user_id`
