@@ -1,0 +1,46 @@
+```js
+
+{   
+    entities: {
+        users: {
+            1: {
+                id: 1,
+                email: "somename@hi.com"
+            },
+            2: {
+                id: 1,
+                email: "someothername@hi.com"
+            }
+        },
+        notes: {
+            2: {
+                id: 2,
+                title: "exercise",
+                body: "run for 45 minutes" 
+                userId: 1
+            },
+            3: {
+                id: 3,
+                title: "cooking",
+                body: "read the New York Times aticle you saved in your browser"
+                userId: 2
+            }
+        },
+        noteBooks: {
+            1: {
+                id: 1,
+                title: "regular day",
+                noteId: [2, 3]
+
+            }
+        }
+    }
+        ui: {
+            modal: true/false
+            loading: true/false
+        },
+        errors: {
+            login: ["Incorect email or password."]
+        },
+        session: {currentUserId: 1}
+    }
