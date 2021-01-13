@@ -3,4 +3,4 @@
 + `GET /` `StaticPagesController#root`
 
 ### API Endpoints
-***
+**
