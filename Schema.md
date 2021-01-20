@@ -22,13 +22,13 @@
 | `title`      | string    | not null                       |
 | `body`       | string    | not null                       |
 | `user_id`    | string    | not null, indexed, foreign key |
-| `note_id`    | integer   | not null, indexed, foreign key |
+| `notebook_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 - `user_id` references `user`
-- `note_id` references `notebook`
-- index on both `user_id` and `note_id`
+- `notebook_id` references `notebook`
+- index on both `user_id` and `notebook_id`
 
 # `Notebooks`
 
@@ -55,3 +55,16 @@
 
 - `user_id` references `user`
 - index on `user_id`
+
+# `tags_note`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `name`       | string    | not null              |
+| `note_id`    | integer   | not null              |
+| `tag_id`     | integer   | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+- `tags_note` joins `note` and `tags`
