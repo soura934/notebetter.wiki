@@ -23,8 +23,8 @@
             3: {
                 id: 3,
                 title: "cooking",
-                body: "read the New York Times aticle you saved in your browser"
-                userId: 2
+                body: "read the New York Times aticle you saved in your browser",
+                userId: 2,
                 notebookId: 1 
             }
         },
@@ -47,13 +47,13 @@
              1: {
                  id: 1,
                  tag_id: 1,
-                 note_id: 1,
+                 note_id: 1
               }
 
-         },
+         }
     }
         ui: {
-            modal: true/false
+            modal: true/false,
             loading: true/false
         },
         errors: {
