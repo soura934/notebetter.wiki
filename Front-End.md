@@ -2,12 +2,21 @@
    + `sign in page`
 + `/signup`
    + `signup form`
-+ `/users/:id`
-   + `user home page`
-+ `/note/:id`
-   + `notes component`
-   + `note form`
-+ `/notebooks/:id`
-   + `notebooks component`
-+ `/notebooks/:id/note_id`
-   + `list all notes under notebooks`
++ `/user`
+   + `sidebar`
+      + `notes`
+      + `notebooks`
+      + `tags`
++ `/user/notes`
+   + `all notes`
+      + `single note`
+   + `note form
++ `/user/notebooks`
+   + ` all notebooks`
+   + `create a new notebook`
+      + `notebook form`
++ `/user/notebooks/:id/notes
+   + `all notes under a notebook`
++ `/user/tags/:id/notes
+   + `all notes under this tag`
+   
