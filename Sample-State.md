@@ -39,8 +39,8 @@
          tags: {
            1: {
                id: 1,
-               name: grind,
-               user_id
+               name: "grind",
+               user_id: 1
             }
         },
         tags_notes: {
