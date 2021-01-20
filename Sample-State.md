@@ -51,7 +51,7 @@
               }
 
          }
-    }
+    },
         ui: {
             modal: true/false,
             loading: true/false
