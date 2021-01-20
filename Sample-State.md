@@ -16,14 +16,16 @@
             2: {
                 id: 2,
                 title: "exercise",
-                body: "run for 45 minutes" 
-                userId: 1
+                body: "run for 45 minutes" ,
+                userId: 1,
+                notebookId: 2
             },
             3: {
                 id: 3,
                 title: "cooking",
                 body: "read the New York Times aticle you saved in your browser"
                 userId: 2
+                notebookId: 1 
             }
         },
         noteBooks: {
@@ -33,7 +35,22 @@
                 noteId: [2, 3]
 
             }
-        }
+        },
+         tags: {
+           1: {
+               id: 1,
+               name: grind,
+               user_id
+            }
+        },
+        tags_notes: {
+             1: {
+                 id: 1,
+                 tag_id: 1,
+                 note_id: 1,
+              }
+
+         },
     }
         ui: {
             modal: true/false
