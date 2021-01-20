@@ -5,7 +5,7 @@
 ### API Endpoints
 
 ## `users`
-+ `GET` /api/users - returns the user information and displayed all notes including notebooks
++ `GET` /api/users/:id - returns the user information and displayed all notes including notebooks
 + `POST` /api/users - sign up
 
 ## `session`
@@ -23,8 +23,11 @@
 + `GET` /api/notebooks - return all notebooks
 + `GET` /api/notebooks/:id - returns a single notebook
 + `POST` /api/notebooks - creates a new notebook
-+ `GET` /api/notebooks/:note_id/notes - display all the notes in a notebooks
 + `DELETE` /api/notes/:id - destroy a note
 
-
+## `tags`
++ `GET` /api/tags - return all tags
++ `GET` /api/tags/:id - returns a single tag
++ `POST` /api/tags - creates a new tag
++ `DELETE` /api/tags/:id - destroy a tag
 
