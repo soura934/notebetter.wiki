@@ -18,7 +18,6 @@ Welcome to the NoteBetter wiki!
 - logged in users can tag only their own notes and notebook
 ## 6. Rich Text Editing(01/26/2021)
 - logged in users will have the option to style the text they write(highlight, underline ...etc)
-## Reminders
 ## 7. Production README (01/29/2021)
 
 
