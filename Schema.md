@@ -56,15 +56,14 @@
 - `user_id` references `user`
 - index on `user_id`
 
-# `tags_note`
+# `tags_notes`
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `name`       | string    | not null              |
 | `note_id`    | integer   | not null              |
 | `tag_id`     | integer   | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-- `tags_note` joins `note` and `tags`
+- `tags_notes` joins `notes` and `tags`
