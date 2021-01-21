@@ -10,13 +10,12 @@
 + `/user/notes`
    + `all notes`
       + `single note`
-   + `note form
++ `/user/notes/:id`
+   + `note form`
 + `/user/notebooks`
    + ` all notebooks`
-   + `create a new notebook`
-      + `notebook form`
-+ `/user/notebooks/:id/notes
-   + `all notes under a notebook`
-+ `/user/tags/:id/notes
++ `/user/notebooks/:id/notes/`
+   + `/user/notebooks/:id/notes/:id`
++ `/user/tags/:id/notes`
    + `all notes under this tag`
    
